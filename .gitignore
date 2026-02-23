@@ -1,0 +1,22 @@
+# Logs
+*.log
+backend.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific
+backend/data/*.db
+backend/data/*.sqlite

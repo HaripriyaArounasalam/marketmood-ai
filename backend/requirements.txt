@@ -1,0 +1,7 @@
+flask
+flask-cors
+tweepy
+requests
+vaderSentiment
+nltk
+python-dotenv
